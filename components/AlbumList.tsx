@@ -21,10 +21,10 @@ const AlbumList = () => {
             Currently viewing {filteredAlbums.length} of {getAlbums.length} albums
         </p>
 
-        <ul className="grid grid-cols-2 w-150 gap-5 mx-auto py-5">
+        <ul className="grid grid-cols-2 w-130 gap-5 mx-auto py-5">
             {
                 filteredAlbums.map((album) => (
-                    <AlbumCard key={album.title} title={album.title} artist={album.artist} genre={album.genre} />
+                    <AlbumCard key={album.title} title={album.title} artist={album.artist} genre={album.genre} image={album.image} />
                 ))
             }
         </ul>
